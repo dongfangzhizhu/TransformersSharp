@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TransformersSharp.Cli/TransformersSharp.Cli.csproj" />
+    <Project Path="src/TransformersSharp/TransformersSharp.csproj" />
+  </Folder>
+</Solution>
